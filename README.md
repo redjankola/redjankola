@@ -9,7 +9,7 @@
 
 ## 👨‍💻 About Me
 
-🎓 I am a second-year Informatics student at the Faculty of Natural Sciences, University of Tirana.  
+🎓 I am a third-year Informatics student at the Faculty of Natural Sciences, University of Tirana.  
 💻 I have a strong passion for coding and software development.  
 🚀 I enjoy learning new technologies and improving my programming skills every day.  
 🧠 I like solving problems, building projects, and exploring how things work under the hood.  
